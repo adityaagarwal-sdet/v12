@@ -1,0 +1,20 @@
+LICENCE AND CREDITS
+
+V12 was built by Aditya Agarwal. It is free to use and not for sale.
+Copyright 2026 Aditya Agarwal.
+
+V12 uses Unreal® Engine. Unreal® is a trademark or registered trademark
+of Epic Games, Inc. in the United States of America and elsewhere.
+Unreal® Engine, Copyright 1998 - 2026, Epic Games, Inc. All rights reserved.
+
+By using the app you agree to this:
+
+- You may use the Unreal Engine code inside it only as part of this app, and only as
+  needed to run it. You may not take it out or use it in other projects.
+- The app and the Unreal Engine code in it come as they are. To the extent the law
+  allows, Aditya Agarwal, Epic Games and their suppliers make no promises, warranties or
+  conditions of any kind about them, and are not liable for any loss or damage
+  that comes from using them.
+
+Portions of this software are copyright © The FreeType Project (www.freetype.org).
+All rights reserved.
